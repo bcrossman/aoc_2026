@@ -1,0 +1,8 @@
+# RStudio / R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Advent of Code puzzle inputs (AoC asks that inputs not be shared publicly)
+**/input*.txt
